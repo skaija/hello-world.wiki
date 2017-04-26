@@ -1,3 +1,3 @@
-# Page2
+# Adding pictures test
 
-Where will this appear?
+![Japsi](https://commons.wikimedia.org/wiki/File:Japspitzpup.jpg)
