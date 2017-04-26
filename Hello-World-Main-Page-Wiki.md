@@ -10,7 +10,7 @@ SmartMet server...
 
 The plugin is used for ...
 
-### 1.1.1 Suburdinate1 (h3 painike) 
+### 1.1.1 Subordinate1 (h3 painike) 
 
 # 2. SmartMet workstation
 
