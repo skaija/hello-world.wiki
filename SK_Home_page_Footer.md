@@ -1,1 +1,1 @@
-SK Home Page Footer
+SK Page Footer used with all of my pages
