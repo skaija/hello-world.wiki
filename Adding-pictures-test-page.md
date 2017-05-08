@@ -6,7 +6,7 @@
 
 ## Test2, picture from the main branche:
 
-https://github.com/skaija/hello-world/blob/master/Penguins.jpg
+![](https://github.com/skaija/hello-world/blob/master/Penguins.jpg)
 
 ## Test3, picture from an issue created here in GitHub:
 
